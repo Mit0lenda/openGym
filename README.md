@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> Este repositório é um **fork** do [openGym de Duarte Santos](https://github.com/DuarteSantos8/openGym).
+> Ele é mantido aqui para estudo e experimentação; a autoria do projeto original pertence aos
+> contribuidores do upstream. Para novidades, documentação e suporte, consulte o repositório original.
+
 <div align="center">
 
 <img src="assets/banner.png" alt="openGym" width="720">
